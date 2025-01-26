@@ -1,0 +1,1 @@
+C:\Users\20100\Kareem - Personal\index1.html\css\hisense\ain-shams.jpeg.jpeg
